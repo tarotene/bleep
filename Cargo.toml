@@ -31,7 +31,7 @@ shell-words = "1.1"
 # 判定レッジャー(#33)のマッチ語ハッシュ化専用。RustCrypto の中核実装で
 # 依存グラフが軽い(乱数生成は自前で /dev/urandom を読み、rand crate は
 # 追加しない — 鍵生成はプロセス起動あたり高々1回)。
-hmac = "0.12"
+hmac = "0.13"
 sha2 = "0.10"
 
 [dev-dependencies]
