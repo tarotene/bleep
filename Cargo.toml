@@ -32,7 +32,7 @@ shell-words = "1.1"
 # 依存グラフが軽い(乱数生成は自前で /dev/urandom を読み、rand crate は
 # 追加しない — 鍵生成はプロセス起動あたり高々1回)。
 hmac = "0.12"
-sha2 = "0.10"
+sha2 = "0.11"
 
 [dev-dependencies]
 assert_cmd = "2"
